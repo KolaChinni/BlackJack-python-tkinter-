@@ -26,5 +26,3 @@ This project simulates a digital version of the classic casino card game where t
 7. **BlackJack (21)** → Instant win!  
 
 ---
-
-## 📂 Project Structure  
